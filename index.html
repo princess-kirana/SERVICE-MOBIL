@@ -152,6 +152,22 @@ Object.assign(R,{
 [3,'Booster rem','Memperingan injakan pedal dengan bantuan vakum atau listrik','Pedal terasa keras saat mesin hidup bisa berarti booster atau selang vakum bermasalah. Jangan dikendarai, periksakan.'],
 [3,'Rem parkir','Menahan mobil saat berhenti','Periksa di tanjakan yang aman. Tuas terlalu tinggi berarti perlu disetel.']].forEach(([c,a,b,d])=>{K[c].t.push([a,b]);R[a]=d});
 
+// ===== Pendalaman kaki-kaki, transmisi, pendingin =====
+Object.assign(R,{
+'Shockbreaker':'Periksa rembesan oli, karet dudukan, dan pantulan bodi. Ganti berpasangan kiri dan kanan.',
+'Ball joint':'Periksa karet boot dan kelonggaran saat roda terangkat dan ditopang jack stand. Ball joint lepas membuat kemudi hilang kendali.',
+'Tie rod':'Setelah tie rod atau long tie rod diganti, lakukan spooring.',
+'Bearing roda':'Dengung yang berubah saat belok dapat mengarah ke bearing, bandingkan juga dengan bunyi ban.',
+'Kopling':'Tanda aus: titik gigit makin tinggi, RPM naik tanpa laju, bau hangus.',
+'Oli transmisi':'Jadwal dan cara cek berbeda tiap mobil. Sebagian matik hanya bisa dicek pada suhu tertentu.',
+'Thermostat':'Macet tertutup membuat overheat, macet terbuka membuat mesin lama panas. Jangan dilepas permanen.',
+'Kipas radiator':'Bila tidak berputar saat panas, periksa sekring, relay, sensor suhu, lalu motor kipas.',
+'Coolant':'Kuras hanya saat dingin, isi sesuai campuran di manual, buang angin, lalu cek ulang level.',
+'Overheat':'Matikan AC, menepi aman, matikan mesin, tunggu dingin. Jangan menyiram mesin panas dengan air.'});
+[[4,'Bushing dan stabilizer link','Karet dan penghubung yang meredam gerak suspensi','Aus menimbulkan bunyi ketukan di jalan rusak. Periksa karet retak atau sobek.'],
+[5,'Mobil matik mogok','Mobil matik tidak boleh sembarangan ditarik atau didorong','Ikuti buku manual. Umumnya roda penggerak harus terangkat atau mobil digendong.'],
+[6,'Tes kebocoran pendingin','Sistem diberi tekanan saat dingin untuk mencari rembesan','Pakai alat tes sesuai tekanan tutup radiator. Periksa selang, pompa, radiator, dan lantai kabin.']].forEach(([c,a,b,d])=>{K[c].t.push([a,b]);R[a]=d});
+
 // ===== Lampiran tiap info: gambar, catatan, link (IndexedDB) =====
 let X={},DB;
 const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
